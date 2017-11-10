@@ -1,0 +1,3 @@
+- use mongodb as datasource
+- audit server action to the datasource (heartbeat, stop, start, movement etc.)
+- screen with the last timestamps 
